@@ -206,7 +206,7 @@ impl Default for Options<'_> {
 impl Options<'_> {
     pub fn special_characters(&self) -> Cow<'static, str> {
         // These always need to be escaped, even if reconfigured.
-        const BASE: &str = "#\\_*<>`|[]";
+        const BASE: &str = "_*[]()~`>#+-=|{}.!\\";
         if DEFAULT_OPTIONS.code_block_token == self.code_block_token
             && DEFAULT_OPTIONS.list_token == self.list_token
             && DEFAULT_OPTIONS.emphasis_token == self.emphasis_token
